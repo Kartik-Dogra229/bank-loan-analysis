@@ -5,6 +5,12 @@ A full-cycle analysis of 38,576 personal loans issued in 2021, built to answer o
 
 ---
 
+## Dashboard Preview
+![Delivery SLA dashboard](images/dashboard-overview.png)
+
+
+---
+
 ## 📖 Project Overview
 
 | | |
