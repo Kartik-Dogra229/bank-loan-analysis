@@ -7,10 +7,8 @@ End-to-end analysis of 38,576 personal loan records to find default risk pattern
 ## Dashboard Preview
 
 ### Overview
-![Dashboard overview](images/dashboard-overview.png)
-
-### Detailed View
-![Dashboard detailed view](images/dashboard-view.png)
+![Dashboard overview](Images/dashboard-overview.png)
+![Dashboard detailed view](Images/dashboard-view.png)
 
 ## Key Findings
 
